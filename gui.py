@@ -113,3 +113,4 @@ def crear_interfaz_grafica():
 
     actualizar_radio(radio.value_selected)  # dibuja lo que haya en el botón marcado
     plt.show()
+    #hola
